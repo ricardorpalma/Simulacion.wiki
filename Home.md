@@ -16,8 +16,8 @@ Este Wiki trabaja sobre tres ejes pedagógicos para el apreondizaje del uso de s
 
 **4. Simulación sistemas complejos**
 
-Dinámica de sistemas
+> Dinámica de sistemas
 
 **5. Simulación dialéctica**
 
-Análisis de sentimiento
+> Análisis de sentimiento
